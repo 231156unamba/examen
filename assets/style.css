@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; background: #f7f7f7; margin: 0; padding: 0; }
+header, footer { background: #e3e3e3; padding: 10px; text-align: center; }
+h2 { color: #333; }
+ul { list-style: none; padding: 0; }
+ul li { margin: 10px 0; }
+a { text-decoration: none; color: #0077cc; }
+a:hover { text-decoration: underline; }
+form { background: #fff; padding: 20px; border-radius: 5px; box-shadow: 0 2px 5px #ccc; max-width: 400px; margin: 20px auto; }
+label { display: block; margin-top: 10px; }
+input, select { width: 100%; padding: 8px; margin-top: 5px; }
+button { margin-top: 15px; padding: 10px 20px; background: #0077cc; color: #fff; border: none; border-radius: 3px; cursor: pointer; }
+button:hover { background: #005fa3; }
+.message { background: #dff0d8; color: #3c763d; padding: 10px; border-radius: 3px; margin-bottom: 10px; }
+.error { background: #f2dede; color: #a94442; padding: 10px; border-radius: 3px; margin-bottom: 10px; }
